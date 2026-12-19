@@ -1,0 +1,30 @@
+# YOLOv5 + YOLOv8 (Ultralytics) 环境依赖
+# torch / torchvision 单独用 CPU 镜像安装，不写在此文件里
+
+ultralytics
+ultralytics-thop
+lap
+
+numpy
+scipy
+opencv-python
+pillow
+matplotlib
+pandas
+seaborn
+
+pyyaml
+requests
+tqdm
+psutil
+py-cpuinfo
+gitpython
+packaging
+setuptools
+
+tensorboard
+onnx
+onnxruntime
+onnxslim
+
+filterpy
