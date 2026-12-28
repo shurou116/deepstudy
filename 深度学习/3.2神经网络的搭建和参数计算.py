@@ -32,7 +32,6 @@ def train():
     print(output.shape)
     print(output)
     print("-"*100)
-    info
     #参1，神经网络模型对象，参2 输入的数据维度
     summary(my_model,input_size=(5,5))
     print("-" * 100)
