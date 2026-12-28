@@ -1,0 +1,49 @@
+<虚拟机>
+    ROS2它只在虚拟机工作
+    ssh，远程连接，用来远程配置不能直接登录的系统，Trae
+    PyTorch：深度学习的框架，和numpy非常相似，可以相互转换
+    numpy：数据化矩阵的一个python包，
+        矩阵：更适合计算机的读取，
+    OpenCV：计算机视觉的处理，可以表示图像，生成图像，也可以读取图像，并对图像进行形态学处理，morography
+    神经网络:由多个神经元组成，分三个大层（输入，隐藏，输出）隐藏>=输入，输出。
+    matplotlib:表示数据曲线（数据可视化）
+    git：用于传仓库，github（仓库）
+        README：对此功能的介绍，GitHub会自动的读取并显示这些东西
+    python：
+        class <名字>
+        STL
+        vactor、Doker、Liear（model）
+        @——————————
+        def fun():
+            fun1()
+            return 0
+        return fun1()
+        treading,表示多个CPU/GPU同时处理这些问题
+        processing:单个CPU/GPU处理多个问题
+        t.lock()
+    C\C++
+        class ()
+        public:
+        protected:
+        private:
+    ROS2
+        publish:发布，类似一个大话筒，进行广播，匹配的都能收到
+        subscribe:订阅，只订阅一种发布类型
+        service：服务，服务多个客户端，但是一次只能处理一次请求，只有在客户端回应后才继续
+        client：客户端：只能向一个服务端发布申请
+        action：动作：分三个阶段：1、3.是service，告诉客户，自己开始、完成。2.是发布，实时发布自己的状态
+        node：节点，是实现功能的基础
+        package：包，是节点的大环境，一般有多个节点
+        xml：接口：一般写法为   int a
+                             int b
+                             int c
+
+                   如果是action这种，有多个阶段
+                   int a
+                   ---
+                   int b
+                   int c
+                   int d
+                   ---
+                   bool e
+        panda\json\csv

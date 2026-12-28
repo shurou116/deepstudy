@@ -1,0 +1,5 @@
+kaiming_uniform_():正态分布的HE初始化，[0,std],std=sqrt(2/fan_in)    #fan_in是输入数
+kaiming_normal_():均匀分布的HE初始化：[-limit,limit],limit=sqrt(6/fan_in)
+
+xavier_uniform_():正态分布的xavier初始化，[0,std],std=sqrt(2/(fan_in+fan_out))    #fan_in是上一层,fan_out为本层神经元数
+xavier_normal_():均匀分布的xavier初始化：[-limit,limit],limit=sqrt(6/(fan_in+fan_out))
