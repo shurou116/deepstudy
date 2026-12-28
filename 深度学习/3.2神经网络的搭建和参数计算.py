@@ -3,7 +3,7 @@ import torch.nn as nn
 from torchsummary import summary
 
 torch.manual_seed(42)
-
+#todo 模型搭建
 class Model(nn.Module):
     def __init__(self):
         super().__init__()
