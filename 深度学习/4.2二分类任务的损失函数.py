@@ -7,7 +7,7 @@ def dm01():
 
     criterion=nn.BCELoss(reduction='mean')
 
-    loss=criterion(y_true,y_pred)
+    loss=criterion(y_pred,y_true)
 
     print(f"loss:{loss:.3f}")
 if __name__=='__main__':
