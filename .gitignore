@@ -2,10 +2,9 @@
 .idea/
 __pycache__/
 *.pyc
-ultralytics/
-yolov5/
-weights/*.pt
 0.0OpenCV.py
 requirements-yolo.txt
 test.py
-第一课
+ultralytics/
+yolov5/
+weights/*.pt
