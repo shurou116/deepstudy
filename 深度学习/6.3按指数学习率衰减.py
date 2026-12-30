@@ -12,7 +12,7 @@ def dm01():
     w=torch.tensor([1.0],requires_grad=True,dtype=torch.float32)
 
     optimizer=optim.SGD([w],lr=lr,momentum=0.9)
-    scheduler=lr_scheduler.ExponentialLR(optimizer,gamma=0.98)
+    scheduler=lr_scheduler.ExponentialLR(optimizer,gamma=0.95)
     lr_list,epoch_list=[],[]
     for epoch in range(epochs):
         epoch_list.append(epoch)
