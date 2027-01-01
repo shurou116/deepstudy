@@ -14,8 +14,8 @@ import time
 class Net(nn.Module):
     def __init__(self,input_dim,output_dim):
         super().__init__()
-        self.linear1=nn.Linear(input_dim,128)
-        self.linear2=nn.Linear(128,256)
+        self.linear1=nn.Linear(input_dim,256)
+        self.linear2=nn.Linear(256,256)
         self.output=nn.Linear(256,output_dim)
 
         self.relu = nn.ReLU()
@@ -67,11 +67,26 @@ def train(train_dataset,input_dim,output_dim):
             print(f"epoch:{epoch+1},loss:{total_loss/batch_num:.4f},time:{time.time()-start_time}")
         print(f"\n\n模型的参数信息是{net.state_dict()}\n\n")
         torch.save(net.state_dict(),r"D:\PyCharm_Surroundings\深度学习\model\phone.model.pth")
+def evaluate(val_dataset, input_dim, output_dim):
+    net = Net(input_dim, output_dim)
+    net.load_state_dict(torch.load(r'.\model\phone.model.pth'))
+    net.eval()
+    test_loader = DataLoader(val_dataset, batch_size=8, shuffle=False)
+    correct, total = 0, 0
+    with torch.no_grad():
+        for x, y in test_loader:
+            y_pred = net(x)
+            y_pred = torch.argmax(y_pred, dim=-1)
+            correct += (y_pred == y).sum().item()
+            total += y.size(0)
+    print(f"逐样本正确率: {correct / total:.4f}")
+
 
 
 if __name__ == "__main__":
     train_dataset,test_dataset,input_dim,output_dim=creat_dataset()
     net = Net(input_dim,output_dim)
-    train(train_dataset,input_dim,output_dim)
+    evaluate(test_dataset,input_dim,output_dim)
+    #train(train_dataset,input_dim,output_dim)
     #summary(net,input_size=(input_dim,),device='cpu')
 
